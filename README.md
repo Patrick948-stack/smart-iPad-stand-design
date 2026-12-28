@@ -11,7 +11,7 @@ Folding stands can tip when you change the angle, because the weight moves and t
 
 <img src="Docs/Art/figures.svg" alt="64 to 288 mm device height. 20 to 100 degree screen angle. No falls in 246 simulated runs. 3.3 kg, calculated" width="100%">
 
-**[The idea](#where-the-idea-came-from)** · **[Turn it around](#turn-it-around)** · **[Steps](#step-by-step)** · **[Try to upset it](#try-to-upset-it)** · **[The grip](#one-grip-any-size)** · **[Inside](#whats-inside)** · **[How it decides](#how-it-decides)** · **[Drawings](#engineering-drawings)**
+**[The idea](#where-the-idea-came-from)** · **[Turn it around](#turn-it-around)** · **[Steps](#step-by-step)** · **[Try to upset it](#try-to-upset-it)** · **[The grip](#one-grip-any-size)** · **[Inside](#whats-inside)** · **[Materials](#materials)** · **[How it decides](#how-it-decides)** · **[Drawings](#engineering-drawings)**
 
 ## Where the idea came from
 
@@ -19,7 +19,7 @@ I use an ordinary folding stand for my iPad, and setting it up is always a pain.
 
 The other push came from videos of robots trained with reinforcement learning to stay on their feet after a jump, and of student-built rockets correcting themselves as they land. I'm interested in robotics, and that is a skill I want to build with this project. It is also a chance to practise 3D design and to think through manufacturing trade-offs, especially how to keep the price down.
 
-One thing I like about ordinary stands is how light they are. My first design comes out at about 3.3 kg, which is heavy, so making it lighter is now a step of its own.
+One thing I like about ordinary stands is how light they are. My first design comes out at about 3.3 kg, which is heavy, so choosing materials and cutting weight is now a step of its own.
 
 ## Turn it around
 
@@ -6586,7 +6586,7 @@ A simple block model, extruded from the outlines on the drawings. The detailed 3
 
 ## Step by step
 
-<img src="Docs/Art/timeline.svg" alt="Done: idea, drawings, control, simulation. Next: 3D design. Later: lighter, learning, electronics, prototype" width="100%">
+<img src="Docs/Art/timeline.svg" alt="Done: idea, drawings, control, simulation. Next: 3D design. Later: materials, learning, electronics, prototype" width="100%">
 
 Open a step to see what it covers.
 
@@ -6631,10 +6631,10 @@ Model every part in CAD, starting with the ballast plate and base. Check that no
 </details>
 
 <details>
-<summary><b>6. Lighter and cheaper</b></summary>
+<summary><b>6. Materials, weight and cost</b></summary>
 <br>
 
-Ordinary stands are light, and this one is about 3.3 kg, with 1.28 kg of that in the steel plate. Use the CAD model to compare less ballast, a wider base and thinner parts, and re-run the push and slope tests on each. Compare ways of making the parts too, because one prototype now costs about US$919 in parts. [Materials list](Docs/Materials%20list.md)
+Choose the final material and process for each part, using the masses from the 3D model. The stand is about 3.3 kg, with 1.28 kg of that in the steel plate, and one prototype costs about US$919 in parts. Both should come down. Compare less ballast, a wider base and thinner parts, and re-run the push and slope tests on each. [Material choices so far](Docs/Material%20choices.md)
 
 </details>
 
@@ -6708,8 +6708,8 @@ The desk tips by 12 degrees. One stand adapts and the other does not.
 
 <table>
 <tr>
-<td width="50%"><img src="Docs/Art/concept-sideways.jpg" alt="Concept image of the stand holding an iPad sideways" width="100%"></td>
-<td width="50%"><img src="Docs/Art/concept-jaw.jpg" alt="Concept image of the top jaw holding the edge of an iPad" width="100%"></td>
+<td width="50%"><img src="Docs/Art/concept-iphone.webp" alt="Concept image of the stand holding an iPhone sideways" width="100%"></td>
+<td width="50%"><img src="Docs/Art/concept-ipad.webp" alt="Concept image of the same stand holding an iPad sideways" width="100%"></td>
 </tr>
 </table>
 
@@ -6719,7 +6719,7 @@ A sprung jaw closes on the top edge by itself, from a small iPhone on its side t
 
 ## What's inside
 
-<img align="right" src="Docs/Art/concept-exploded.jpg" alt="Concept image of the whole stand taken apart" width="46%">
+<img align="right" src="Docs/Art/concept-exploded.webp" alt="Concept image of the whole stand taken apart" width="46%">
 
 **It never needs its motors to stay standing.** Worm gears hold every joint with no power, and slip clutches let you move it by hand with a flat battery.
 
@@ -6732,9 +6732,34 @@ A sprung jaw closes on the top edge by itself, from a small iPhone on its side t
 
 [Every part, with prices](Docs/Materials%20list.md)
 
-<sub>Image: AI-generated, for illustrative purposes only.</sub>
-
 <br clear="both">
+
+<table>
+<tr>
+<td width="50%"><img src="Docs/Art/concept-load-cell.webp" alt="Concept image of a load cell in one corner of the base" width="100%"><br><sub>How it feels the weight: one load cell above each foot bends slightly under load.</sub></td>
+<td width="50%"><img src="Docs/Art/concept-base.webp" alt="Concept image of the base from above, with four load cells, two battery cells and a circuit board" width="100%"><br><sub>In the base: four load cells, two battery cells, the main board and the tilt dial.</sub></td>
+</tr>
+</table>
+
+<sub>AI-generated, for illustrative purposes only. Some details differ from the design.</sub>
+
+## Materials
+
+**Nothing is final yet.** Each part has a working choice, so that weight and price could be estimated. These are the trade-offs still to settle.
+
+| Part | Working choice | Also considering | The trade-off |
+|---|---|---|---|
+| Arm links | 6061 aluminium | Printed nylon, die casting | Weight against flex and cost |
+| Ballast plate | Mild steel | Less steel, wider base | Weight against desk space |
+| Cradle | Aluminium plate | Bent sheet, printed nylon | Weight high up against stiffness |
+| Base cover | ABS or PETG | Bent aluminium sheet | Cost and radio signal against feel |
+| Worm wheels | Bronze | Acetal | Load and wear against noise and cost |
+
+A first calculation for the arm links, under the worst load the design allows:
+
+<img src="Docs/Art/materials.svg" alt="Both arm links weigh 304 grams in aluminium, 204 in magnesium, 105 in printed nylon and 143 in printed PETG. Flex at the screen is 0.02, 0.03, 0.75 and 0.83 degrees" width="100%">
+
+Nylon would save about 200 g, but its flex uses up most of the 1 degree accuracy target. The bigger saving is the 1,280 g steel plate. [Full comparison and next steps](Docs/Material%20choices.md)
 
 ## How it decides
 
@@ -6814,7 +6839,7 @@ Eight A3 sheets. Click one for full size, or get the [PDF](3%20Drawings/Smart%20
 
 | To see | Open |
 |---|---|
-| Mechanical design | [Design decisions](Docs/Design%20decisions.md) · [Specifications](Docs/Design%20specifications.md) · [Materials list](Docs/Materials%20list.md) |
+| Mechanical design | [Design decisions](Docs/Design%20decisions.md) · [Specifications](Docs/Design%20specifications.md) · [Material choices](Docs/Material%20choices.md) · [Materials list](Docs/Materials%20list.md) |
 | Control and simulation | [Program and results](Docs/Control%20program%20and%20results.md) · [controller.py](4%20Simulation/controller.py) · [stand_sim.py](4%20Simulation/stand_sim.py) |
 | Testing and planning | [Test plan](Docs/Test%20plan.md) · [Risks and next steps](Docs/Risks%20and%20next%20steps.md) · [Sources](Docs/Sources.md) |
 

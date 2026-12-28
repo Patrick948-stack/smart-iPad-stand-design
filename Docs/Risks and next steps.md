@@ -29,7 +29,7 @@ Import the DXF sheets into CAD at full size and model the ballast plate, base, o
 
 ### Lighter and cheaper
 
-The stand is about 3.3 kg, and 1.28 kg of that is the steel plate. One prototype costs about US$919 in parts. Both should come down, without giving up the safety margin.
+The stand is about 3.3 kg, and 1.28 kg of that is the steel plate. One prototype costs about US$919 in parts. Both should come down, without giving up the safety margin. The materials being compared are in [Material choices](Material%20choices.md).
 
 | Question | How to answer it |
 |---|---|

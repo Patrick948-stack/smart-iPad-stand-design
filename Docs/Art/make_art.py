@@ -276,7 +276,7 @@ def figures(c):
     save("figures", 880, 128, "64 to 288 mm device height. 20 to 100 degree screen angle. 0 falls in 246 simulated runs. 3.3 kg stand, calculated", "", body)
 
 
-STEPS = ["Idea", "Drawings", "Control", "Simulation", "3D design", "Lighter", "Learning", "Electronics", "Prototype"]
+STEPS = ["Idea", "Drawings", "Control", "Simulation", "3D design", "Materials", "Learning", "Electronics", "Prototype"]
 DONE = 4                                   # how many steps are finished. The one after them is shown as next
 
 
@@ -296,7 +296,23 @@ def timeline(c):
             body += (f'<circle class="pulse" cx="{x(i)}" cy="{y}" r="19" fill="{c["on"]}"/>' if on else "")
             body += f'<circle cx="{x(i)}" cy="{y}" r="19" fill="{c["on"] if on else c["bg"]}" stroke="{c["on"] if on else "#949BA5"}" stroke-width="2.5"/>' + text(x(i), y + 7, i + 1, 19, "#fff" if on else c["soft"], 700, "middle")
         body += text(x(i), y + 48, s, 17, c["ink"] if i <= DONE else c["soft"], 700 if i == DONE else 500, "middle")
-    save("timeline", 880, 164, "Steps. Done: idea, drawings, control, simulation. Next: 3D design. Later: lighter, learning, electronics, prototype", css, body)
+    save("timeline", 880, 164, "Steps. Done: idea, drawings, control, simulation. Next: 3D design. Later: materials, learning, electronics, prototype", css, body)
+
+
+def materials(c):
+    """Bars for the first material comparison: mass of the two link housings, and flex at the screen."""
+    import materials as M
+    rows = M.compare(); y = lambda i: 112 + 50 * i
+    body = f'<rect width="880" height="336" rx="14" fill="{c["bg"]}"/>' + text(250, 42, "Both arm links", 21, c["ink"], 700) + text(250, 68, "grams, lower is lighter", 18, c["soft"])
+    body += text(570, 42, "Flex at the screen", 21, c["ink"], 700) + text(570, 68, "degrees, lower is steadier", 18, c["soft"])
+    for i, (name, (m, f, _)) in enumerate(rows.items()):
+        col = c["ink"] if i == 0 else "#949BA5"
+        body += text(28, y(i) + 6, name, 19, c["ink"], 700 if i == 0 else 400)
+        for x, v, k, s in ((250, m, 210 / 320, f"{m:.0f}"), (570, f, 210, f"{f:.2f}")):
+            body += f'<rect x="{x}" y="{y(i) - 12}" width="{max(v * k, 3):.0f}" height="24" rx="3" fill="{col}"/>' + (text(round(x + v * k - 10), y(i) + 6, s, 19, "#17191C", 600, "end") if x > 500 and v > .5
+                      else text(round(x + max(v * k, 3) + 9), y(i) + 6, s, 19, c["ink"], 600))
+    body += f'<path d="M780 88V284" stroke="{c["on"]}" stroke-width="2" stroke-dasharray="5 5"/>' + text(780, 310, "1° accuracy target", 18, c["on"], 600, "middle")
+    save("materials", 880, 336, "Mass of both arm links and flex at the screen. " + ". ".join(f"{n}: {m:.0f} grams, {f:.2f} degrees" for n, (m, f, _) in rows.items()), "", body)
 
 
 def sheet_previews():
@@ -311,7 +327,7 @@ if __name__ == "__main__":
     a = {k: v[:, 6] for k, v in dict(tap=tap, knock=knock, turn=turn, carry=carry).items()}
     err = lambda x: f"{abs(x[-1] - x[0]):.1f}°"
     print({k: (round(v[0], 1), round(v.min(), 1), round(v.max(), 1), round(v[-1], 1)) for k, v in a.items()})
-    figures(C); timeline(C); sheet_previews(); replay(C, runs)
+    figures(C); timeline(C); materials(C); sheet_previews(); replay(C, runs)
     scene("tap", C, tap, f"{np.abs(a['tap'] - a['tap'][0]).max():.1f}°", "is the most the screen moves", ["Six 3 N taps. The motors stay off."], [(1, "tapping")], 2)
     scene("knock", C, knock, f"{np.abs(a['knock'] - a['knock'][0]).max():.0f}° and back", f"It returns to within {err(a['knock'])}", ["A 14 N knock slips the clutches.", "The base is held."], [(1, "knock")], 1.4)
     scene("turn", C, turn, f"{a['turn'][0]:.0f}° to {a['turn'][-1]:.0f}°", "It keeps the angle set by hand", ["A slow turn is a request, not a knock."], [(1, "turned"), (3.5, "let go")], 3.4)

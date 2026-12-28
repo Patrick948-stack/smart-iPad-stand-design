@@ -9,14 +9,16 @@ from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "Docs", "Art")
 SHOWN = {
-    "concept-sideways.jpg": "10-ipad-sideways.png",
-    "concept-jaw.jpg": "25-jaw-close-up.png",
-    "concept-exploded.jpg": "22-exploded-view.png",
+    "concept-ipad.webp": "10-ipad-sideways.png",
+    "concept-iphone.webp": "23-iphone-sideways.png",
+    "concept-exploded.webp": "22-exploded-view.png",
+    "concept-base.webp": "20-inside-base-with-board.png",
+    "concept-load-cell.webp": "21-load-cell-close-up.png",
 }
 
 if __name__ == "__main__":
     for small, name in SHOWN.items():
         img = Image.open(os.path.join(HERE, "ChatGPT images", name)).convert("RGB")
-        img.thumbnail((1200, 1200), Image.LANCZOS)
-        img.save(os.path.join(OUT, small), quality=88)
+        img.thumbnail((960, 960), Image.LANCZOS)
+        img.save(os.path.join(OUT, small), quality=80, method=6)
         print(small, img.size)

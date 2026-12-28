@@ -2,7 +2,7 @@
 
 > **AI-generated, for illustrative purposes only.** These 23 images show the look the design is aiming for. Shapes, parts and details differ from the real design, and from image to image. The [engineering drawings](../../3%20Drawings/Smart%20stand%20drawings.pdf) are the reference.
 
-The names say what each image shows, which is not always what the prompt asked for. The [main README](../../README.md) uses three of them. Images 11 and 12, at 90 and 100 degrees, were not made as single images.
+The names say what each image shows, which is not always what the prompt asked for. The [main README](../../README.md) uses five of them. Images 11 and 12, at 90 and 100 degrees, were not made as single images.
 
 | File | What it shows | Used in the README |
 |---|---|---|
@@ -23,9 +23,9 @@ The names say what each image shows, which is not always what the prompt asked f
 | [17-inside-arm.png](17-inside-arm.png) | Inside the arm |  |
 | [18-joint-cutaway.png](18-joint-cutaway.png) | A joint cut open |  |
 | [19-exploded-cradle.png](19-exploded-cradle.png) | The cradle taken apart |  |
-| [20-inside-base-with-board.png](20-inside-base-with-board.png) | Inside the base, with the circuit board |  |
-| [21-load-cell-close-up.png](21-load-cell-close-up.png) | A load cell in the base |  |
+| [20-inside-base-with-board.png](20-inside-base-with-board.png) | Inside the base, with the circuit board | What's inside |
+| [21-load-cell-close-up.png](21-load-cell-close-up.png) | A load cell in the base | What's inside |
 | [22-exploded-view.png](22-exploded-view.png) | The whole stand taken apart | What's inside |
-| [23-iphone-sideways.png](23-iphone-sideways.png) | iPhone held sideways |  |
+| [23-iphone-sideways.png](23-iphone-sideways.png) | iPhone held sideways | The grip |
 | [24-empty-stand-jaw-raised.png](24-empty-stand-jaw-raised.png) | Empty stand, jaw raised |  |
-| [25-jaw-close-up.png](25-jaw-close-up.png) | The jaw on the edge of an iPad | The grip |
+| [25-jaw-close-up.png](25-jaw-close-up.png) | The jaw on the edge of an iPad |  |
