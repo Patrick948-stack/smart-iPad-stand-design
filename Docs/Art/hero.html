@@ -1,0 +1,45 @@
+<!doctype html><meta charset="utf-8">
+<style>
+*{margin:0;box-sizing:border-box}body{width:1280px;height:600px;overflow:hidden;background:#e4e6e9;font-family:Inter,'Segoe UI',Helvetica,Arial,sans-serif;color:#17191c}
+canvas{position:absolute;inset:0}
+.t{position:absolute;left:68px;top:128px;width:560px}
+h1{font-size:82px;line-height:.98;letter-spacing:-3.6px;font-weight:700}
+p{margin-top:26px;font-size:30px;line-height:1.35;color:#4b5158;letter-spacing:-.4px}
+.a{position:absolute;left:68px;bottom:60px;display:flex;align-items:baseline;gap:16px}
+.a b{font-size:64px;font-weight:600;letter-spacing:-2px;font-variant-numeric:tabular-nums;min-width:128px}
+.a span{font-size:24px;color:#4b5158}
+</style>
+<div class="t"><h1>Smart<br>iPad stand</h1><p>Set the angle.<br>It finds its own balance.</p></div>
+<div class="a"><b id="n">70°</b><span>screen angle</span></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+import * as T from 'three'; import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+const W=1280,H=600,r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+r.setSize(W,H);r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.toneMapping=T.NoToneMapping;
+document.body.prepend(r.domElement);
+const BG=0xe4e6e9,sc=new T.Scene();sc.background=new T.Color(BG);
+sc.environment=new T.PMREMGenerator(r).fromScene(new RoomEnvironment(r),.04).texture;
+const cam=new T.PerspectiveCamera(22,W/H,10,5000);cam.position.set(660,330,990);cam.lookAt(0,158,0);cam.setViewOffset(W,H,-285,0,W,H);
+const L=20;for(let i=0;i<L;i++){const a=i/L*6.283,d=new T.DirectionalLight(0xffffff,1.5/L);d.position.set(150+[120,260,400][i%3]*Math.cos(a),900,260+[120,260,400][i%3]*Math.sin(a));
+ d.castShadow=true;d.shadow.mapSize.set(1024,1024);Object.assign(d.shadow.camera,{left:-380,right:380,top:380,bottom:-380,near:100,far:1800});d.shadow.bias=-.0008;d.shadow.normalBias=3;d.shadow.radius=4;sc.add(d)}
+// the floor multiplies the background by how much of the light reaches it, so shadows are soft and the page colour stays exact
+let lit=0;sc.traverse(o=>{if(o.isDirectionalLight)lit+=o.intensity*o.position.clone().normalize().y});
+const E=.22,g=new T.Mesh(new T.PlaneGeometry(6000,6000),new T.MeshLambertMaterial({blending:T.MultiplyBlending,emissive:0xffffff,emissiveIntensity:E}));g.material.color.setScalar((1.002-E)*Math.PI/lit);
+g.rotation.x=-Math.PI/2;g.receiveShadow=true;sc.add(g);
+const cv=document.createElement('canvas');cv.width=430;cv.height=560;const x=cv.getContext('2d');
+let q=x.createLinearGradient(0,0,430,560);q.addColorStop(0,'#dfe6ef');q.addColorStop(.5,'#7fa3d6');q.addColorStop(1,'#27477f');x.fillStyle=q;x.fillRect(0,0,430,560);
+for(let i=0;i<5;i++){x.beginPath();x.moveTo(-20,250+i*62);x.bezierCurveTo(130,120+i*70,280,430+i*40,460,210+i*75);x.lineTo(460,600);x.lineTo(-20,600);x.closePath();x.fillStyle=`rgba(${30+i*6},${72-i*8},${150-i*18},.24)`;x.fill()}
+const tex=new T.CanvasTexture(cv);tex.colorSpace=T.SRGBColorSpace;
+const M=(c,m,ro,e=.8)=>new T.MeshStandardMaterial({color:c,metalness:m,roughness:ro,envMapIntensity:e});
+const mats={alu:M(0xd3d6da,.55,.36),alu2:M(0xb4b9bf,.6,.36),pin:M(0x6d737b,.7,.32),base:M(0x3a3e44,.35,.5),rubber:M(0x202327,0,.9),device:M(0x50555c,.7,.35),screen:new T.MeshBasicMaterial({map:tex})};
+const root=new T.Group();root.rotation.x=-Math.PI/2;sc.add(root);
+const G=[root];const D=window.DATA;for(let i=1;i<4;i++){const o=new T.Group();o.position.set(...D.at[i-1]);G[i-1].add(o);G.push(o)}
+for(const p of D.parts){const s=new T.Shape(p.o.map(v=>new T.Vector2(...v)));const b=p.m=='screen'?0:Math.min(1.6,p.d*.24);
+ const e=new T.ExtrudeGeometry(s,{depth:p.d-2*b,bevelEnabled:b>0,bevelSize:b,bevelThickness:b,bevelOffset:-b,bevelSegments:3,curveSegments:6});e.translate(0,0,b);
+ if(p.m=='screen'){const u=e.attributes.uv,v=e.attributes.position;e.computeBoundingBox();const k=e.boundingBox;for(let i=0;i<u.count;i++)u.setXY(i,(v.getY(i)-k.min.y)/(k.max.y-k.min.y),(v.getX(i)-k.min.x)/(k.max.x-k.min.x))}
+ if(p.k=='side')e.applyMatrix4(new T.Matrix4().makeBasis(new T.Vector3(1,0,0),new T.Vector3(0,0,1),new T.Vector3(0,-1,0)).setPosition(0,p.s+p.d,0));else e.translate(0,0,p.s);
+ const m=new T.Mesh(e,mats[p.m]);m.castShadow=p.m!='screen';m.receiveShadow=p.m!='screen';G[p.l].add(m)}
+const led=new T.Mesh(new T.BoxGeometry(1,24,3),new T.MeshBasicMaterial({color:0xffffff}));led.position.set(100,0,18);root.add(led);
+window.show=(a,b,c,n)=>{[a,b,c].forEach((v,i)=>G[i+1].rotation.y=-v*Math.PI/180);document.getElementById('n').textContent=Math.round(n)+'°';r.render(sc,cam)};
+show(...D.first);window.ready=1;
+</script>

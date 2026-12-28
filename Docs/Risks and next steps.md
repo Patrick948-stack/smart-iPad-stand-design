@@ -11,7 +11,7 @@ Design rev B, 27 December 2026. Calculated and simulated, nothing built yet.
 | A hard shove still tips it | Try a wider base or more ballast. This is the main trade-off to settle before the 3D model is final |
 | Worm gears can creep when vibrated | Test T-02. The backup is an even shallower worm or a small brake |
 | Shoulder margin is thin | Measure the real clutch spread in T-04, then choose between a larger wheel and a counter-spring |
-| 3.3 kg is heavy to carry | Fine for a desk. A travel version would be a separate design |
+| 3.3 kg is heavy to carry | Now a design goal, because ordinary stands are light. See [Lighter and cheaper](#lighter-and-cheaper) |
 | Parts cost is high | Shared parts, printed or cast housings, stock gears. Get quotes before any promise on price |
 | Lithium battery and radio rules | Before selling, expect battery tests (UN 38.3, IEC 62133-2), product safety (IEC 62368-1) and FCC checks. A certified radio module does not cover the rest of the product. Confirm the list with a test lab |
 
@@ -26,6 +26,17 @@ Design rev B, 27 December 2026. Calculated and simulated, nothing built yet.
 ### 3D model
 
 Import the DXF sheets into CAD at full size and model the ballast plate, base, one joint, both links and the cradle, in that order. Check the elbow and wrist for contact through the full travel. Drawing the parts already revealed one collision between the cradle and the upper link, which is now blocked by a wrist limit of 95 to 178 degrees. Replace the estimated masses with the CAD values and run the simulation again.
+
+### Lighter and cheaper
+
+The stand is about 3.3 kg, and 1.28 kg of that is the steel plate. One prototype costs about US$919 in parts. Both should come down, without giving up the safety margin.
+
+| Question | How to answer it |
+|---|---|
+| How much ballast is really needed? | Reduce the plate in steps and repeat the press, shove and slope tests in the simulation |
+| Can a wider base replace weight? | Compare foot spacings at the same margin, and weigh that against desk space |
+| Which parts are heavier than they need to be? | Use the CAD masses and stresses to thin the links, housings and cradle |
+| Which way of making each part is cheapest? | Compare printed, machined, cast and bent sheet parts, for one prototype and for a small batch |
 
 ### Reinforcement learning
 
