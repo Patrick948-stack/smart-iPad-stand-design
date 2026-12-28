@@ -11,7 +11,15 @@ Folding stands can tip when you change the angle, because the weight moves and t
 
 <img src="Docs/Art/figures.svg" alt="64 to 288 mm device height. 20 to 100 degree screen angle. No falls in 246 simulated runs. 3.3 kg, calculated" width="100%">
 
-**[Turn it around](#turn-it-around)** · **[Steps](#step-by-step)** · **[Try to upset it](#try-to-upset-it)** · **[The grip](#one-grip-any-size)** · **[Inside](#whats-inside)** · **[How it decides](#how-it-decides)** · **[Drawings](#engineering-drawings)**
+**[The idea](#where-the-idea-came-from)** · **[Turn it around](#turn-it-around)** · **[Steps](#step-by-step)** · **[Try to upset it](#try-to-upset-it)** · **[The grip](#one-grip-any-size)** · **[Inside](#whats-inside)** · **[How it decides](#how-it-decides)** · **[Drawings](#engineering-drawings)**
+
+## Where the idea came from
+
+I use an ordinary folding stand for my iPad, and setting it up is always a pain. I have to hunt for the right combination of angles, because if the centre of mass of the stand and iPad together ends up in the wrong place, the whole thing tilts and falls. So I asked myself what it would take to design a stand that does this on its own. It would sense the weight of the device and the slope of the table, then move to a position where it won't fall.
+
+The other push came from videos of robots trained with reinforcement learning to stay on their feet after a jump, and of student-built rockets correcting themselves as they land. I'm interested in robotics, and that is a skill I want to build with this project. It is also a chance to practise 3D design and to think through manufacturing trade-offs, especially how to keep the price down.
+
+One thing I like about ordinary stands is how light they are. My first design comes out at about 3.3 kg, which is heavy, so making it lighter is now a step of its own.
 
 ## Turn it around
 
@@ -6578,7 +6586,7 @@ A simple block model, extruded from the outlines on the drawings. The detailed 3
 
 ## Step by step
 
-<img src="Docs/Art/timeline.svg" alt="Done: idea, drawings, control, simulation. Next: 3D design. Later: learning, electronics, prototype" width="100%">
+<img src="Docs/Art/timeline.svg" alt="Done: idea, drawings, control, simulation. Next: 3D design. Later: lighter, learning, electronics, prototype" width="100%">
 
 Open a step to see what it covers.
 
@@ -6586,7 +6594,7 @@ Open a step to see what it covers.
 <summary><b>1. Idea ✓</b></summary>
 <br>
 
-A stand that finds its own balance instead of leaving that to you. Ideas that were tried and rejected are in [Design decisions](Docs/Design%20decisions.md).
+A stand that finds its own balance instead of leaving that to you. [Where it came from](#where-the-idea-came-from). Ideas that were tried and rejected are in [Design decisions](Docs/Design%20decisions.md).
 
 </details>
 
@@ -6623,7 +6631,15 @@ Model every part in CAD, starting with the ballast plate and base. Check that no
 </details>
 
 <details>
-<summary><b>6. Learning</b></summary>
+<summary><b>6. Lighter and cheaper</b></summary>
+<br>
+
+Ordinary stands are light, and this one is about 3.3 kg, with 1.28 kg of that in the steel plate. Use the CAD model to compare less ballast, a wider base and thinner parts, and re-run the push and slope tests on each. Compare ways of making the parts too, because one prototype now costs about US$919 in parts. [Materials list](Docs/Materials%20list.md)
+
+</details>
+
+<details>
+<summary><b>7. Learning</b></summary>
 <br>
 
 Add reinforcement learning on top of the control program. It makes small corrections while the safety checks stay in charge, and it has to beat the current program on pushes and slopes it has never seen.
@@ -6631,7 +6647,7 @@ Add reinforcement learning on top of the control program. It makes small correct
 </details>
 
 <details>
-<summary><b>7. Electronics</b></summary>
+<summary><b>8. Electronics</b></summary>
 <br>
 
 Turn the block diagram into a circuit design: four load cells, three motors, a dial, an ESP32-S3 and a two-cell battery.
@@ -6639,7 +6655,7 @@ Turn the block diagram into a circuit design: four load cells, three motors, a d
 </details>
 
 <details>
-<summary><b>8. Prototype</b></summary>
+<summary><b>9. Prototype</b></summary>
 <br>
 
 Build one and run the [22 bench tests](Docs/Test%20plan.md), beginning with a dummy plate instead of a real iPad.

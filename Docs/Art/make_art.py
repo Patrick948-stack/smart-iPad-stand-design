@@ -276,12 +276,12 @@ def figures(c):
     save("figures", 880, 128, "64 to 288 mm device height. 20 to 100 degree screen angle. 0 falls in 246 simulated runs. 3.3 kg stand, calculated", "", body)
 
 
-STEPS = ["Idea", "Drawings", "Control", "Simulation", "3D design", "Learning", "Electronics", "Prototype"]
+STEPS = ["Idea", "Drawings", "Control", "Simulation", "3D design", "Lighter", "Learning", "Electronics", "Prototype"]
 DONE = 4                                   # how many steps are finished. The one after them is shown as next
 
 
 def timeline(c):
-    x = lambda i: 62 + 108 * i
+    x = lambda i: 56 + 96 * i
     y = 88
     css = ("@keyframes pulse{0%{transform:scale(1);opacity:.45}80%,100%{transform:scale(2.1);opacity:0}}"
            f".pulse{{transform-origin:{x(DONE)}px {y}px;opacity:0;animation:pulse 2.4s ease-out infinite}}")
@@ -295,8 +295,8 @@ def timeline(c):
             on = i == DONE
             body += (f'<circle class="pulse" cx="{x(i)}" cy="{y}" r="19" fill="{c["on"]}"/>' if on else "")
             body += f'<circle cx="{x(i)}" cy="{y}" r="19" fill="{c["on"] if on else c["bg"]}" stroke="{c["on"] if on else "#949BA5"}" stroke-width="2.5"/>' + text(x(i), y + 7, i + 1, 19, "#fff" if on else c["soft"], 700, "middle")
-        body += text(x(i), y + 48, s, 18, c["ink"] if i <= DONE else c["soft"], 700 if i == DONE else 500, "middle")
-    save("timeline", 880, 164, "Steps. Done: idea, drawings, control, simulation. Next: 3D design. Later: learning, electronics, prototype", css, body)
+        body += text(x(i), y + 48, s, 17, c["ink"] if i <= DONE else c["soft"], 700 if i == DONE else 500, "middle")
+    save("timeline", 880, 164, "Steps. Done: idea, drawings, control, simulation. Next: 3D design. Later: lighter, learning, electronics, prototype", css, body)
 
 
 def sheet_previews():
