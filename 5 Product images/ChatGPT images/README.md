@@ -2,11 +2,11 @@
 
 > **AI-generated, for illustrative purposes only.** These 23 images show the look the design is aiming for. Shapes, parts and details differ from the real design, and from image to image. The [engineering drawings](../../3%20Drawings/Smart%20stand%20drawings.pdf) are the reference.
 
-The names say what each image shows, which is not always what the prompt asked for. The [main README](../../README.md) uses four of them. Images 11 and 12, at 90 and 100 degrees, were not made as single images.
+The names say what each image shows, which is not always what the prompt asked for. The [main README](../../README.md) uses three of them. Images 11 and 12, at 90 and 100 degrees, were not made as single images.
 
 | File | What it shows | Used in the README |
 |---|---|---|
-| [01-main-front-right.png](01-main-front-right.png) | The stand holding an iPad | Banner |
+| [01-main-front-right.png](01-main-front-right.png) | The stand holding an iPad |  |
 | [02-empty-stand-front.png](02-empty-stand-front.png) | Empty stand from the front |  |
 | [03-side-profile.png](03-side-profile.png) | Side view |  |
 | [04-side-low-angle.png](04-side-low-angle.png) | Side view, nearly flat |  |

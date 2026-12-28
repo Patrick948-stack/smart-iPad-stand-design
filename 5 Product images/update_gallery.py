@@ -2,7 +2,6 @@
 
 The README shows only a few images, so that it stays short. To swap one, change its file name below, then run
     python update_gallery.py        (needs pillow)
-The banner uses 01-main-front-right.png. After changing that one, run make_art.py in Docs/Art.
 """
 import os
 from PIL import Image
