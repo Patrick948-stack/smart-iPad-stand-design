@@ -1,6 +1,5 @@
 """Draws the still views in the README from the block model and the drawing dimensions:
 the stand taken apart, the inside of the base, and the stand empty, with an iPad upright and with an iPad sideways.
-Versions without labels go to 5 Product images/References, for use with the ChatGPT prompts.
 Sizes come from the drawing sheets: 3 (base), 4 (plate), 5 (links), 6 (joint) and 7 (cradle).
 Run:  python make_views.py     (needs what make_hero.py needs)
 """
@@ -11,7 +10,6 @@ from playwright.sync_api import sync_playwright
 HERE = os.path.dirname(os.path.abspath(__file__))
 from block_model import D, IPAD, K, P, parts
 
-REF = os.path.join(HERE, "..", "..", "5 Product images", "References")
 MOTOR_L = 43.0
 
 
@@ -154,19 +152,19 @@ def standing(dev, tilt, device=True):
     return dict(items=s.items, labels=[], cam=[800, 400, -900], look=[12, 165, 0], up=[0, 1, 0], size=[760, 760], floor=.3)
 
 
-VIEWS = {   # name: (scene, corner radius, name of the unlabelled copy for ChatGPT)
-    "exploded": (exploded, 20, "N Exploded view"),
-    "base": (base, 20, "O Inside the base"),
-    "stand-empty": (lambda: standing((0, P.JAW[0], 215.0, 6.1), 75, False), 16, "P Empty stand"),
-    "stand-upright": (lambda: standing(IPAD, 70), 16, "Q iPad upright"),
-    "stand-sideways": (lambda: standing(P.DEVICES["iPad Air 13 landscape"], 60), 16, "R iPad sideways"),
+VIEWS = {   # name: (scene, corner radius)
+    "exploded": (exploded, 20),
+    "base": (base, 20),
+    "stand-empty": (lambda: standing((0, P.JAW[0], 215.0, 6.1), 75, False), 16),
+    "stand-upright": (lambda: standing(IPAD, 70), 16),
+    "stand-sideways": (lambda: standing(P.DEVICES["iPad Air 13 landscape"], 60), 16),
 }
 
 
 def main(route=None):
     with sync_playwright() as pw:
         b = pw.chromium.launch(args=["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"])
-        for name, (make, radius, ref) in VIEWS.items():
+        for name, (make, radius) in VIEWS.items():
             data = make(); w, h = data["size"]
             data["labels"] = [dict(side=a, x=x, y=y, w=t, t=words, p=p and [float(v) for v in p]) for a, x, y, t, words, p in data["labels"]]
             page = b.new_page(viewport=dict(width=w, height=h)); page.on("pageerror", lambda e: print("page error:", e))
@@ -174,7 +172,7 @@ def main(route=None):
                 route(page)
             page.add_init_script("window.DATA=" + json.dumps(data))
             page.goto("file://" + os.path.join(HERE, "views.html")); page.wait_for_function("window.ready", timeout=120000)
-            page.screenshot(path=os.path.join(REF, ref + ".png")); page.evaluate("label()")
+            page.evaluate("label()")
             img = Image.open(io.BytesIO(page.screenshot())).convert("RGB"); page.close()
             big = Image.new("L", (4 * w, 4 * h)); ImageDraw.Draw(big).rounded_rectangle((0, 0, 4 * w - 1, 4 * h - 1), 4 * radius, fill=255)
             img.putalpha(big.resize(img.size, Image.LANCZOS)); img.save(os.path.join(HERE, name + ".webp"), quality=84, method=6)

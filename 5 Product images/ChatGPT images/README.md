@@ -2,7 +2,7 @@
 
 > **AI-generated, for illustrative purposes only.** These 23 images show the look the design is aiming for. Shapes, parts and details differ from the real design, and from image to image. The [engineering drawings](../../3%20Drawings/Smart%20stand%20drawings.pdf) are the reference.
 
-The names say what each image shows, which is not always what the prompt asked for. The [main README](../../README.md) no longer uses them, because the arm, joints and base differ from the drawings. For new ones that match, see [Prompts for matching photos](../Prompts%20for%20matching%20photos.md). Images 11 and 12, at 90 and 100 degrees, were not made as single images.
+The names say what each image shows, which is not always what the prompt asked for. The [main README](../../README.md) no longer uses them, because the arm, joints and base differ from the drawings. It uses views built from the drawing dimensions instead. Images 11 and 12, at 90 and 100 degrees, were not made as single images.
 
 | File | What it shows |
 |---|---|
