@@ -6708,8 +6708,9 @@ The desk tips by 12 degrees. One stand adapts and the other does not.
 
 <table>
 <tr>
-<td width="50%"><img src="Docs/Art/concept-iphone.webp" alt="Concept image of the stand holding an iPhone sideways" width="100%"></td>
-<td width="50%"><img src="Docs/Art/concept-ipad.webp" alt="Concept image of the same stand holding an iPad sideways" width="100%"></td>
+<td width="33%" align="center"><img src="Docs/Art/concept-empty.webp" alt="Concept image of the empty stand" width="100%"><br><sub>Empty</sub></td>
+<td width="33%" align="center"><img src="Docs/Art/concept-upright.webp" alt="Concept image of the stand holding an iPad upright" width="100%"><br><sub>iPad upright</sub></td>
+<td width="33%" align="center"><img src="Docs/Art/concept-sideways.webp" alt="Concept image of the stand holding an iPad sideways" width="100%"><br><sub>iPad sideways</sub></td>
 </tr>
 </table>
 
@@ -6734,12 +6735,10 @@ A sprung jaw closes on the top edge by itself, from a small iPhone on its side t
 
 <br clear="both">
 
-<table>
-<tr>
-<td width="50%"><img src="Docs/Art/concept-load-cell.webp" alt="Concept image of a load cell in one corner of the base" width="100%"><br><sub>How it feels the weight: one load cell above each foot bends slightly under load.</sub></td>
-<td width="50%"><img src="Docs/Art/concept-base.webp" alt="Concept image of the base from above, with four load cells, two battery cells and a circuit board" width="100%"><br><sub>In the base: four load cells, two battery cells, the main board and the tilt dial.</sub></td>
-</tr>
-</table>
+<p align="center">
+<img src="Docs/Art/concept-base.webp" alt="Concept image of the base from above, with four load cells, two battery cells and a circuit board" width="70%">
+<br><sub>Inside the base: four load cells, two battery cells, the main board and the tilt dial. The shoulder motor is not shown.</sub>
+</p>
 
 <sub>AI-generated, for illustrative purposes only. Some details differ from the design.</sub>
 

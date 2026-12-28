@@ -8,17 +8,20 @@ from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "Docs", "Art")
-SHOWN = {
-    "concept-ipad.webp": "10-ipad-sideways.png",
-    "concept-iphone.webp": "23-iphone-sideways.png",
-    "concept-exploded.webp": "22-exploded-view.png",
-    "concept-base.webp": "20-inside-base-with-board.png",
-    "concept-load-cell.webp": "21-load-cell-close-up.png",
+SHOWN = {                                  # small copy: (image, centre of a square crop from 0 to 1, or None to keep the whole image)
+    "concept-empty.webp": ("06-empty-stand-front-right.png", .49),
+    "concept-upright.webp": ("15-ipad-upright-wide.png", .47),
+    "concept-sideways.webp": ("10-ipad-sideways.png", .49),
+    "concept-exploded.webp": ("22-exploded-view.png", None),
+    "concept-base.webp": ("20-inside-base-with-board.png", None),
 }
 
 if __name__ == "__main__":
-    for small, name in SHOWN.items():
+    for small, (name, at) in SHOWN.items():
         img = Image.open(os.path.join(HERE, "ChatGPT images", name)).convert("RGB")
-        img.thumbnail((960, 960), Image.LANCZOS)
+        if at is not None:
+            x = min(max(round(img.width * at - img.height / 2), 0), img.width - img.height)
+            img = img.crop((x, 0, x + img.height, img.height))
+        img.thumbnail((960, 960) if at is None else (640, 640), Image.LANCZOS)
         img.save(os.path.join(OUT, small), quality=80, method=6)
         print(small, img.size)
