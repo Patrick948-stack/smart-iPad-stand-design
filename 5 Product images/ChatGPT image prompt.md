@@ -2,6 +2,8 @@
 
 This makes 25 photorealistic images of design rev B, one view in each image.
 
+> For the exploded view, the inside of the base and the whole stand, use the newer [Prompts for matching photos](Prompts%20for%20matching%20photos.md). Those attach accurate 3D views, so they are easier to get right.
+
 ## Already made images with the first version?
 
 The grip that holds the iPad has changed, so the images that show it are out of date.

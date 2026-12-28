@@ -1,0 +1,35 @@
+<!doctype html><meta charset="utf-8">
+<style>*{margin:0;box-sizing:border-box}body{overflow:hidden;background:#e4e6e9;font-family:Inter,'Segoe UI',Helvetica,Arial,sans-serif}
+canvas,svg{position:absolute;inset:0}text{font-size:25px;fill:#17191c;font-weight:500}path{fill:none;stroke:#6b727b;stroke-width:1.6}circle{fill:#17191c}</style>
+<svg id="s"></svg>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+import * as T from 'three'; import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+const D=window.DATA,[W,H]=D.size,r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+r.setSize(W,H);r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.toneMapping=T.NoToneMapping;document.body.prepend(r.domElement);
+const sc=new T.Scene();sc.background=new T.Color(0xe4e6e9);sc.environment=new T.PMREMGenerator(r).fromScene(new RoomEnvironment(r),.04).texture;
+document.getElementById('s').setAttribute('width',W);document.getElementById('s').setAttribute('height',H);const cam=new T.PerspectiveCamera(D.fov||20,W/H,10,9000);cam.up.set(...D.up);cam.position.set(...D.cam);cam.lookAt(...D.look);
+for(let i=0;i<12;i++){const a=i/12*6.283,d=new T.DirectionalLight(0xffffff,1.6*(D.dim||1)/12),R=[120,320][i%2];d.position.set(320+R*Math.cos(a),1400,-420+R*Math.sin(a));d.castShadow=true;
+ d.shadow.mapSize.set(2048,2048);Object.assign(d.shadow.camera,{left:-650,right:650,top:900,bottom:-650,near:100,far:3200});d.shadow.bias=-.0008;d.shadow.normalBias=2;d.shadow.radius=3;sc.add(d)}
+let lit=0;sc.traverse(o=>{if(o.isDirectionalLight)lit+=o.intensity*o.position.clone().normalize().y});
+const E=D.floor,g=new T.Mesh(new T.PlaneGeometry(9000,9000),new T.MeshLambertMaterial({blending:T.MultiplyBlending,emissive:0xffffff,emissiveIntensity:E}));g.material.color.setScalar((1.002-E)*Math.PI/lit);
+g.rotation.x=-Math.PI/2;g.position.y=-1;g.receiveShadow=true;if(E<1)sc.add(g);
+const M=(c,m,ro,e=.8)=>new T.MeshStandardMaterial({color:c,metalness:m,roughness:ro,envMapIntensity:e*(D.dim||1)});
+const cv=document.createElement('canvas');cv.width=8;cv.height=512;const x=cv.getContext('2d'),q=x.createLinearGradient(0,0,0,512);q.addColorStop(0,'#dfe6ef');q.addColorStop(.5,'#7fa3d6');q.addColorStop(1,'#27477f');x.fillStyle=q;x.fillRect(0,0,8,512);
+const tex=new T.CanvasTexture(cv);tex.colorSpace=T.SRGBColorSpace;
+const mats={alu:M(0xd3d6da,.55,.36),alu2:M(0xb4b9bf,.6,.36),pin:M(0x7b828a,.7,.32),base:M(0x3a3e44,.35,.5),rubber:M(0x202327,0,.9),device:M(0x50555c,.7,.35),screen:new T.MeshBasicMaterial({map:tex}),
+ steel:M(0x9aa1a9,.75,.38),bronze:M(0xb98242,.7,.36),motor:M(0xc3c7cc,.8,.28),dark:M(0x2b2e33,.2,.7),pcb:M(0x2c6a4c,.1,.6),chip:M(0x1c1f23,.2,.5),shield:M(0xa4aab1,.25,.45),bar:M(0xa9afb6,.3,.45),cell:M(0x3f68ad,.15,.45),led:new T.MeshBasicMaterial({color:0xffffff})};
+const root=new T.Group();root.rotation.x=-Math.PI/2;sc.add(root);
+for(const p of D.items){const h=new T.Group();h.position.set(...p.at);h.rotation.y=-p.a*Math.PI/180;root.add(h);const m=mats[p.m],add=(e)=>{const o=new T.Mesh(e,m);o.castShadow=o.receiveShadow=p.m!='screen'&&p.m!='led';h.add(o)};
+ if(p.k=='rod'){const e=new T.CylinderGeometry(p.r,p.r,p.d,48);e.rotateZ(Math.PI/2);e.translate(p.s+p.d/2,0,0);add(e);
+  if(p.w){const n=p.d/p.w,c=new T.CatmullRomCurve3([...Array(Math.round(n*16)+1)].map((_,i)=>new T.Vector3(p.s+p.d*i/(n*16),(p.r+.6)*Math.cos(i*Math.PI/8),(p.r+.6)*Math.sin(i*Math.PI/8))));add(new T.TubeGeometry(c,Math.round(n*24),1.05,6))}
+  continue}
+ const s=new T.Shape(p.o.map(v=>new T.Vector2(...v)));for(const k of p.h)s.holes.push(new T.Path(k.map(v=>new T.Vector2(...v))));
+ const b=p.m=='screen'||p.h.length?0:Math.min(1.6,p.d*.24),e=new T.ExtrudeGeometry(s,{depth:p.d-2*b,bevelEnabled:b>0,bevelSize:b,bevelThickness:b,bevelOffset:-b,bevelSegments:3});e.translate(0,0,b);
+ if(p.m=='screen'){const u=e.attributes.uv,v=e.attributes.position;e.computeBoundingBox();const k=e.boundingBox;for(let i=0;i<u.count;i++)u.setXY(i,.5,(v.getX(i)-k.min.x)/(k.max.x-k.min.x))}
+ if(p.k=='side')e.applyMatrix4(new T.Matrix4().makeBasis(new T.Vector3(1,0,0),new T.Vector3(0,0,1),new T.Vector3(0,-1,0)).setPosition(0,p.s+p.d,0));else e.translate(0,0,p.s);add(e)}
+r.render(sc,cam);
+window.label=()=>{let t='';for(const l of D.labels){if(!l.p){t+=`<text x="${l.x}" y="${l.y}">${l.t}</text>`;continue}const v=new T.Vector3(l.p[0],l.p[2],-l.p[1]).project(cam),X=(v.x+1)*W/2,Y=(1-v.y)*H/2,L=l.side=='l',tx=L?l.x:l.x,ex=tx+(L?l.w+12:-12);
+ t+=`<path d="M${ex} ${l.y-8}H${L?ex+14:ex-14}L${X} ${Y}"/><circle cx="${X}" cy="${Y}" r="4"/><text x="${tx}" y="${l.y}">${l.t}</text>`}document.getElementById('s').innerHTML=t};
+window.ready=1;
+</script>

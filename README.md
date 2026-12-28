@@ -6708,19 +6708,15 @@ The desk tips by 12 degrees. One stand adapts and the other does not.
 
 <table>
 <tr>
-<td width="33%" align="center"><img src="Docs/Art/concept-empty.webp" alt="Concept image of the empty stand" width="100%"><br><sub>Empty</sub></td>
-<td width="33%" align="center"><img src="Docs/Art/concept-upright.webp" alt="Concept image of the stand holding an iPad upright" width="100%"><br><sub>iPad upright</sub></td>
-<td width="33%" align="center"><img src="Docs/Art/concept-sideways.webp" alt="Concept image of the stand holding an iPad sideways" width="100%"><br><sub>iPad sideways</sub></td>
+<td width="33%" align="center"><img src="Docs/Art/stand-empty.webp" alt="The empty stand, with the jaw at its lowest position" width="100%"><br><sub>Empty</sub></td>
+<td width="33%" align="center"><img src="Docs/Art/stand-upright.webp" alt="The stand holding an iPad upright" width="100%"><br><sub>iPad upright</sub></td>
+<td width="33%" align="center"><img src="Docs/Art/stand-sideways.webp" alt="The stand holding an iPad sideways" width="100%"><br><sub>iPad sideways</sub></td>
 </tr>
 </table>
-
-<sub>AI-generated, for illustrative purposes only. Some details differ from the design.</sub>
 
 A sprung jaw closes on the top edge by itself, from a small iPhone on its side to a 13-inch iPad. It needs no motor and no power. A simpler bottom ledge was tested first, and it lost the device in about half of the bump and carry tests. [See the comparison](Docs/Design%20decisions.md#the-grip-is-a-ledge-enough).
 
 ## What's inside
-
-<img align="right" src="Docs/Art/concept-exploded.webp" alt="Concept image of the whole stand taken apart" width="46%">
 
 **It never needs its motors to stay standing.** Worm gears hold every joint with no power, and slip clutches let you move it by hand with a flat battery.
 
@@ -6733,14 +6729,13 @@ A sprung jaw closes on the top edge by itself, from a small iPhone on its side t
 
 [Every part, with prices](Docs/Materials%20list.md)
 
-<br clear="both">
+<img src="Docs/Art/exploded.webp" alt="The stand taken apart: iPad, sprung top jaw, open cradle, two arm links, three worm gear drives with slip clutches, pedestal, base cover, load cells, main board, battery cells, tilt dial, steel plate and feet" width="100%">
 
-<p align="center">
-<img src="Docs/Art/concept-base.webp" alt="Concept image of the base from above, with four load cells, two battery cells and a circuit board" width="70%">
-<br><sub>Inside the base: four load cells, two battery cells, the main board and the tilt dial. The shoulder motor is not shown.</sub>
-</p>
+**Under the cover,** seen from above:
 
-<sub>AI-generated, for illustrative purposes only. Some details differ from the design.</sub>
+<img src="Docs/Art/base.webp" alt="Inside the base from above. USB-C port at the back, two battery cells, a load cell in each corner, the tilt dial on the right, the main board and the status light at the front" width="100%">
+
+<sub>These views are built from the drawing dimensions. Wires and screws are left out.</sub>
 
 ## Materials
 
