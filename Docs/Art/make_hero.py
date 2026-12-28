@@ -3,7 +3,7 @@ Someone asks for 35, then 95, then 70 degrees. Playback is twice real speed.
 Run:  python make_hero.py     (needs playwright with Chromium, pillow, and what make_art.py needs)
 """
 import io, json, os, sys
-from PIL import Image
+from PIL import Image, ImageDraw
 from playwright.sync_api import sync_playwright
 HERE = os.path.dirname(os.path.abspath(__file__))
 from block_model import P, parts
@@ -51,6 +51,10 @@ def main(route=None):
         for q in pics:
             page.evaluate("a=>show(...a)", list(q)); frames.append(Image.open(io.BytesIO(page.screenshot())).convert("RGB"))
         b.close()
+    big = Image.new("L", (5120, 2400)); ImageDraw.Draw(big).rounded_rectangle((0, 0, 5119, 2399), 80, fill=255)
+    corners = big.resize((1280, 600), Image.LANCZOS)
+    for f in frames:
+        f.putalpha(corners)
     frames[0].save(os.path.join(HERE, "hero-still.webp"), quality=86, method=6)
     if len(frames) > 1:
         frames[0].save(os.path.join(HERE, "hero.webp"), save_all=True, append_images=frames[1:], duration=1000 // FPS, loop=0, quality=QUALITY, method=4, kmin=3, kmax=5)

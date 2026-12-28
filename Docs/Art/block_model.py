@@ -78,7 +78,8 @@ def triangles(tilt=70, tol=1.6):
                 v = v[:, [0, 2, 1]]; f = f[:, ::-1]
             at, a = place[level]; c, s = np.cos(np.radians(a)), np.sin(np.radians(a))
             x, z = v[:, 0] * c - v[:, 2] * s + at[0], v[:, 0] * s + v[:, 2] * c + at[1]
-            yield from np.c_[x, v[:, 1], z][f]
+            y, t = v[:, 1], np.radians(-55)                # turned so that GitHub's viewer opens on the screen side
+            yield from np.c_[x * np.cos(t) - y * np.sin(t), x * np.sin(t) + y * np.cos(t), z][f]
 
 
 def stl():
