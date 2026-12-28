@@ -38,7 +38,7 @@ Check: three drive units, two forked links, one steel plate, light bar on the fr
 
 ## 2. Inside the base
 
-Attach **O Inside the base, front at the bottom.png**.
+Attach **O Inside the base.png**.
 
 ```text
 Turn the attached image into a photorealistic studio product photo. It is an accurate view straight down into the open base of a motorised iPad stand, made from the engineering dimensions. The FRONT of the base is at the BOTTOM of the picture.

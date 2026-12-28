@@ -156,7 +156,7 @@ def standing(dev, tilt, device=True):
 
 VIEWS = {   # name: (scene, corner radius, name of the unlabelled copy for ChatGPT)
     "exploded": (exploded, 20, "N Exploded view"),
-    "base": (base, 20, "O Inside the base, front at the bottom"),
+    "base": (base, 20, "O Inside the base"),
     "stand-empty": (lambda: standing((0, P.JAW[0], 215.0, 6.1), 75, False), 16, "P Empty stand"),
     "stand-upright": (lambda: standing(IPAD, 70), 16, "Q iPad upright"),
     "stand-sideways": (lambda: standing(P.DEVICES["iPad Air 13 landscape"], 60), 16, "R iPad sideways"),
