@@ -1,0 +1,5122 @@
+[
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 20,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 20,
+  "case": "jolt",
+  "moved_mm": 10.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 20,
+  "case": "carry",
+  "moved_mm": 10.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 20,
+  "case": "pull",
+  "moved_mm": 62.4,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 45,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 45,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 45,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 45,
+  "case": "pull",
+  "moved_mm": 66.9,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 60,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 60,
+  "case": "jolt",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 60,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 60,
+  "case": "pull",
+  "moved_mm": 66.1,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 70,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 70,
+  "case": "jolt",
+  "moved_mm": 28.4,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 70,
+  "case": "carry",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 70,
+  "case": "pull",
+  "moved_mm": 64.7,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 75,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 75,
+  "case": "jolt",
+  "moved_mm": 49.7,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 75,
+  "case": "carry",
+  "moved_mm": 31.9,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 75,
+  "case": "pull",
+  "moved_mm": 64.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 80,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 80,
+  "case": "jolt",
+  "moved_mm": 64.0,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 80,
+  "case": "carry",
+  "moved_mm": 62.9,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 80,
+  "case": "pull",
+  "moved_mm": 65.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 90,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 90,
+  "case": "jolt",
+  "moved_mm": 60.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 90,
+  "case": "carry",
+  "moved_mm": 65.9,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 90,
+  "case": "pull",
+  "moved_mm": 68.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 100,
+  "case": "still",
+  "moved_mm": 66.3,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 100,
+  "case": "jolt",
+  "moved_mm": 66.3,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 100,
+  "case": "carry",
+  "moved_mm": 63.9,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 portrait",
+  "tilt": 100,
+  "case": "pull",
+  "moved_mm": 66.3,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 20,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 20,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 20,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 20,
+  "case": "pull",
+  "moved_mm": 62.1,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 45,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 45,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 45,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 45,
+  "case": "pull",
+  "moved_mm": 65.7,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 60,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 60,
+  "case": "jolt",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 60,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 60,
+  "case": "pull",
+  "moved_mm": 64.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 70,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 70,
+  "case": "jolt",
+  "moved_mm": 28.1,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 70,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 70,
+  "case": "pull",
+  "moved_mm": 63.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 75,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 75,
+  "case": "jolt",
+  "moved_mm": 50.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 75,
+  "case": "carry",
+  "moved_mm": 22.3,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 75,
+  "case": "pull",
+  "moved_mm": 63.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 80,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 80,
+  "case": "jolt",
+  "moved_mm": 64.0,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 80,
+  "case": "carry",
+  "moved_mm": 63.4,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 80,
+  "case": "pull",
+  "moved_mm": 64.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 90,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 90,
+  "case": "jolt",
+  "moved_mm": 61.0,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 90,
+  "case": "carry",
+  "moved_mm": 64.2,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 90,
+  "case": "pull",
+  "moved_mm": 67.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 100,
+  "case": "still",
+  "moved_mm": 67.0,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 100,
+  "case": "jolt",
+  "moved_mm": 67.0,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 100,
+  "case": "carry",
+  "moved_mm": 63.9,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPad Air 13 landscape",
+  "tilt": 100,
+  "case": "pull",
+  "moved_mm": 67.0,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 20,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 20,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 20,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 20,
+  "case": "pull",
+  "moved_mm": 64.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 45,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 45,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 45,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 45,
+  "case": "pull",
+  "moved_mm": 65.4,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 60,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 60,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 60,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 60,
+  "case": "pull",
+  "moved_mm": 66.3,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 70,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 70,
+  "case": "jolt",
+  "moved_mm": 14.7,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 70,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 70,
+  "case": "pull",
+  "moved_mm": 66.3,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 75,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 75,
+  "case": "jolt",
+  "moved_mm": 53.6,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 75,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 75,
+  "case": "pull",
+  "moved_mm": 61.9,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 80,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 80,
+  "case": "jolt",
+  "moved_mm": 61.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 80,
+  "case": "carry",
+  "moved_mm": 62.4,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 80,
+  "case": "pull",
+  "moved_mm": 67.2,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 90,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 90,
+  "case": "jolt",
+  "moved_mm": 62.4,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 90,
+  "case": "carry",
+  "moved_mm": 61.6,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 90,
+  "case": "pull",
+  "moved_mm": 68.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 100,
+  "case": "still",
+  "moved_mm": 60.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 100,
+  "case": "jolt",
+  "moved_mm": 60.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 100,
+  "case": "carry",
+  "moved_mm": 61.6,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 100,
+  "case": "pull",
+  "moved_mm": 60.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 20,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 20,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 20,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 20,
+  "case": "pull",
+  "moved_mm": 68.4,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 45,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 45,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 45,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 45,
+  "case": "pull",
+  "moved_mm": 68.6,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 60,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 60,
+  "case": "jolt",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 60,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 60,
+  "case": "pull",
+  "moved_mm": 63.4,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 70,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 70,
+  "case": "jolt",
+  "moved_mm": 29.1,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 70,
+  "case": "carry",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 70,
+  "case": "pull",
+  "moved_mm": 67.3,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 75,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 75,
+  "case": "jolt",
+  "moved_mm": 52.4,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 75,
+  "case": "carry",
+  "moved_mm": 26.2,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 75,
+  "case": "pull",
+  "moved_mm": 70.6,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 80,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 80,
+  "case": "jolt",
+  "moved_mm": 65.0,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 80,
+  "case": "carry",
+  "moved_mm": 64.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 80,
+  "case": "pull",
+  "moved_mm": 62.9,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 90,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 90,
+  "case": "jolt",
+  "moved_mm": 62.1,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 90,
+  "case": "carry",
+  "moved_mm": 66.7,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 90,
+  "case": "pull",
+  "moved_mm": 60.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 100,
+  "case": "still",
+  "moved_mm": 61.3,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 100,
+  "case": "jolt",
+  "moved_mm": 61.3,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 100,
+  "case": "carry",
+  "moved_mm": 64.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 100,
+  "case": "pull",
+  "moved_mm": 61.3,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 20,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 20,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 20,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 20,
+  "case": "pull",
+  "moved_mm": 61.1,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 45,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 45,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 45,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 45,
+  "case": "pull",
+  "moved_mm": 65.9,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 60,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 60,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 60,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 60,
+  "case": "pull",
+  "moved_mm": 64.4,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 70,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 70,
+  "case": "jolt",
+  "moved_mm": 19.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 70,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 70,
+  "case": "pull",
+  "moved_mm": 65.1,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 75,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 75,
+  "case": "jolt",
+  "moved_mm": 37.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 75,
+  "case": "carry",
+  "moved_mm": 3.4,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 75,
+  "case": "pull",
+  "moved_mm": 66.9,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 80,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 80,
+  "case": "jolt",
+  "moved_mm": 60.4,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 80,
+  "case": "carry",
+  "moved_mm": 60.1,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 80,
+  "case": "pull",
+  "moved_mm": 60.2,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 90,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 90,
+  "case": "jolt",
+  "moved_mm": 65.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 90,
+  "case": "carry",
+  "moved_mm": 63.9,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 90,
+  "case": "pull",
+  "moved_mm": 67.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 100,
+  "case": "still",
+  "moved_mm": 62.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 100,
+  "case": "jolt",
+  "moved_mm": 62.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 100,
+  "case": "carry",
+  "moved_mm": 67.1,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge only",
+  "load": "Design payload 1.0 kg",
+  "tilt": 100,
+  "case": "pull",
+  "moved_mm": 62.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 20,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 20,
+  "case": "jolt",
+  "moved_mm": 10.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 20,
+  "case": "carry",
+  "moved_mm": 10.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 20,
+  "case": "pull",
+  "moved_mm": 62.4,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 45,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 45,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 45,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 45,
+  "case": "pull",
+  "moved_mm": 66.9,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 60,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 60,
+  "case": "jolt",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 60,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 60,
+  "case": "pull",
+  "moved_mm": 66.1,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 70,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 70,
+  "case": "jolt",
+  "moved_mm": 28.4,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 70,
+  "case": "carry",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 70,
+  "case": "pull",
+  "moved_mm": 64.7,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 75,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 75,
+  "case": "jolt",
+  "moved_mm": 49.7,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 75,
+  "case": "carry",
+  "moved_mm": 31.9,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 75,
+  "case": "pull",
+  "moved_mm": 64.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 80,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 80,
+  "case": "jolt",
+  "moved_mm": 64.0,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 80,
+  "case": "carry",
+  "moved_mm": 62.9,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 80,
+  "case": "pull",
+  "moved_mm": 65.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 90,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 90,
+  "case": "jolt",
+  "moved_mm": 60.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 90,
+  "case": "carry",
+  "moved_mm": 65.9,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 90,
+  "case": "pull",
+  "moved_mm": 68.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 100,
+  "case": "still",
+  "moved_mm": 66.3,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 100,
+  "case": "jolt",
+  "moved_mm": 66.3,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 100,
+  "case": "carry",
+  "moved_mm": 63.9,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 portrait",
+  "tilt": 100,
+  "case": "pull",
+  "moved_mm": 66.3,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 20,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 20,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 20,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 20,
+  "case": "pull",
+  "moved_mm": 62.1,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 45,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 45,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 45,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 45,
+  "case": "pull",
+  "moved_mm": 65.7,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 60,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 60,
+  "case": "jolt",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 60,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 60,
+  "case": "pull",
+  "moved_mm": 64.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 70,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 70,
+  "case": "jolt",
+  "moved_mm": 28.1,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 70,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 70,
+  "case": "pull",
+  "moved_mm": 63.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 75,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 75,
+  "case": "jolt",
+  "moved_mm": 50.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 75,
+  "case": "carry",
+  "moved_mm": 22.3,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 75,
+  "case": "pull",
+  "moved_mm": 63.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 80,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 80,
+  "case": "jolt",
+  "moved_mm": 64.0,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 80,
+  "case": "carry",
+  "moved_mm": 63.4,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 80,
+  "case": "pull",
+  "moved_mm": 64.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 90,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 90,
+  "case": "jolt",
+  "moved_mm": 61.0,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 90,
+  "case": "carry",
+  "moved_mm": 64.2,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 90,
+  "case": "pull",
+  "moved_mm": 67.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 100,
+  "case": "still",
+  "moved_mm": 67.0,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 100,
+  "case": "jolt",
+  "moved_mm": 67.0,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 100,
+  "case": "carry",
+  "moved_mm": 63.9,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPad Air 13 landscape",
+  "tilt": 100,
+  "case": "pull",
+  "moved_mm": 67.0,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 20,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 20,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 20,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 20,
+  "case": "pull",
+  "moved_mm": 47.4,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 45,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 45,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 45,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 45,
+  "case": "pull",
+  "moved_mm": 46.7,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 60,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 60,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 60,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 60,
+  "case": "pull",
+  "moved_mm": 46.9,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 70,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 70,
+  "case": "jolt",
+  "moved_mm": 14.7,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 70,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 70,
+  "case": "pull",
+  "moved_mm": 47.1,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 75,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 75,
+  "case": "jolt",
+  "moved_mm": 44.2,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 75,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 75,
+  "case": "pull",
+  "moved_mm": 48.7,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 80,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 80,
+  "case": "jolt",
+  "moved_mm": 48.6,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 80,
+  "case": "carry",
+  "moved_mm": 46.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 80,
+  "case": "pull",
+  "moved_mm": 48.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 90,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 90,
+  "case": "jolt",
+  "moved_mm": 48.4,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 90,
+  "case": "carry",
+  "moved_mm": 48.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 90,
+  "case": "pull",
+  "moved_mm": 48.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 100,
+  "case": "still",
+  "moved_mm": 48.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 100,
+  "case": "jolt",
+  "moved_mm": 48.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 100,
+  "case": "carry",
+  "moved_mm": 48.7,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 100,
+  "case": "pull",
+  "moved_mm": 48.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 20,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 20,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 20,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 20,
+  "case": "pull",
+  "moved_mm": 68.4,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 45,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 45,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 45,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 45,
+  "case": "pull",
+  "moved_mm": 68.6,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 60,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 60,
+  "case": "jolt",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 60,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 60,
+  "case": "pull",
+  "moved_mm": 63.4,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 70,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 70,
+  "case": "jolt",
+  "moved_mm": 29.1,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 70,
+  "case": "carry",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 70,
+  "case": "pull",
+  "moved_mm": 67.3,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 75,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 75,
+  "case": "jolt",
+  "moved_mm": 52.4,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 75,
+  "case": "carry",
+  "moved_mm": 26.2,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 75,
+  "case": "pull",
+  "moved_mm": 70.6,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 80,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 80,
+  "case": "jolt",
+  "moved_mm": 65.0,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 80,
+  "case": "carry",
+  "moved_mm": 64.5,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 80,
+  "case": "pull",
+  "moved_mm": 62.9,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 90,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 90,
+  "case": "jolt",
+  "moved_mm": 62.1,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 90,
+  "case": "carry",
+  "moved_mm": 66.7,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 90,
+  "case": "pull",
+  "moved_mm": 60.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 100,
+  "case": "still",
+  "moved_mm": 61.3,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 100,
+  "case": "jolt",
+  "moved_mm": 61.3,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 100,
+  "case": "carry",
+  "moved_mm": 64.8,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 100,
+  "case": "pull",
+  "moved_mm": 61.3,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 20,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 20,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 20,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 20,
+  "case": "pull",
+  "moved_mm": 12.6,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 45,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 45,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 45,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 45,
+  "case": "pull",
+  "moved_mm": 14.7,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 60,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 60,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 60,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 60,
+  "case": "pull",
+  "moved_mm": 16.6,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 70,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 70,
+  "case": "jolt",
+  "moved_mm": 1.8,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 70,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 70,
+  "case": "pull",
+  "moved_mm": 18.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 75,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 75,
+  "case": "jolt",
+  "moved_mm": 3.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 75,
+  "case": "carry",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 75,
+  "case": "pull",
+  "moved_mm": 18.7,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 80,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 80,
+  "case": "jolt",
+  "moved_mm": 4.1,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 80,
+  "case": "carry",
+  "moved_mm": 1.4,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 80,
+  "case": "pull",
+  "moved_mm": 19.5,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 90,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 90,
+  "case": "jolt",
+  "moved_mm": 5.7,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 90,
+  "case": "carry",
+  "moved_mm": 3.6,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 90,
+  "case": "pull",
+  "moved_mm": 21.0,
+  "out": true
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 100,
+  "case": "still",
+  "moved_mm": 1.7,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 100,
+  "case": "jolt",
+  "moved_mm": 7.0,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 100,
+  "case": "carry",
+  "moved_mm": 5.2,
+  "out": false
+ },
+ {
+  "grip": "Bottom ledge, 12 mm lip",
+  "load": "Design payload 1.0 kg",
+  "tilt": 100,
+  "case": "pull",
+  "moved_mm": 22.4,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 20,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 20,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 20,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 20,
+  "case": "pull",
+  "moved_mm": 60.4,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 45,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 45,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 45,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 45,
+  "case": "pull",
+  "moved_mm": 62.3,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 60,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 60,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 60,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 60,
+  "case": "pull",
+  "moved_mm": 76.8,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 70,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 70,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 70,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 70,
+  "case": "pull",
+  "moved_mm": 72.7,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 75,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 75,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 75,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 75,
+  "case": "pull",
+  "moved_mm": 72.7,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 80,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 80,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 80,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 80,
+  "case": "pull",
+  "moved_mm": 73.0,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 90,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 90,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 90,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 90,
+  "case": "pull",
+  "moved_mm": 60.4,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 100,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 100,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 100,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 portrait",
+  "tilt": 100,
+  "case": "pull",
+  "moved_mm": 65.6,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 20,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 20,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 20,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 20,
+  "case": "pull",
+  "moved_mm": 74.2,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 45,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 45,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 45,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 45,
+  "case": "pull",
+  "moved_mm": 73.3,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 60,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 60,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 60,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 60,
+  "case": "pull",
+  "moved_mm": 71.0,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 70,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 70,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 70,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 70,
+  "case": "pull",
+  "moved_mm": 67.4,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 75,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 75,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 75,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 75,
+  "case": "pull",
+  "moved_mm": 67.7,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 80,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 80,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 80,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 80,
+  "case": "pull",
+  "moved_mm": 69.1,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 90,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 90,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 90,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 90,
+  "case": "pull",
+  "moved_mm": 74.0,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 100,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 100,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 100,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPad Air 13 landscape",
+  "tilt": 100,
+  "case": "pull",
+  "moved_mm": 62.7,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 20,
+  "case": "still",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 20,
+  "case": "jolt",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 20,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 20,
+  "case": "pull",
+  "moved_mm": 70.5,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 45,
+  "case": "still",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 45,
+  "case": "jolt",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 45,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 45,
+  "case": "pull",
+  "moved_mm": 76.4,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 60,
+  "case": "still",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 60,
+  "case": "jolt",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 60,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 60,
+  "case": "pull",
+  "moved_mm": 79.3,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 70,
+  "case": "still",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 70,
+  "case": "jolt",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 70,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 70,
+  "case": "pull",
+  "moved_mm": 68.9,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 75,
+  "case": "still",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 75,
+  "case": "jolt",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 75,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 75,
+  "case": "pull",
+  "moved_mm": 64.5,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 80,
+  "case": "still",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 80,
+  "case": "jolt",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 80,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 80,
+  "case": "pull",
+  "moved_mm": 77.9,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 90,
+  "case": "still",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 90,
+  "case": "jolt",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 90,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 90,
+  "case": "pull",
+  "moved_mm": 78.3,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 100,
+  "case": "still",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 100,
+  "case": "jolt",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 100,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 100,
+  "case": "pull",
+  "moved_mm": 74.3,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 20,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 20,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 20,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 20,
+  "case": "pull",
+  "moved_mm": 64.8,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 45,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 45,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 45,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 45,
+  "case": "pull",
+  "moved_mm": 60.4,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 60,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 60,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 60,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 60,
+  "case": "pull",
+  "moved_mm": 67.8,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 70,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 70,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 70,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 70,
+  "case": "pull",
+  "moved_mm": 72.1,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 75,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 75,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 75,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 75,
+  "case": "pull",
+  "moved_mm": 60.4,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 80,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 80,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 80,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 80,
+  "case": "pull",
+  "moved_mm": 66.2,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 90,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 90,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 90,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 90,
+  "case": "pull",
+  "moved_mm": 62.6,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 100,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 100,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 100,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 100,
+  "case": "pull",
+  "moved_mm": 60.0,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 20,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 20,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 20,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 20,
+  "case": "pull",
+  "moved_mm": 65.6,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 45,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 45,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 45,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 45,
+  "case": "pull",
+  "moved_mm": 64.6,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 60,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 60,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 60,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 60,
+  "case": "pull",
+  "moved_mm": 70.5,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 70,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 70,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 70,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 70,
+  "case": "pull",
+  "moved_mm": 69.0,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 75,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 75,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 75,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 75,
+  "case": "pull",
+  "moved_mm": 71.3,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 80,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 80,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 80,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 80,
+  "case": "pull",
+  "moved_mm": 62.1,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 90,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 90,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 90,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 90,
+  "case": "pull",
+  "moved_mm": 72.7,
+  "out": true
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 100,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 100,
+  "case": "jolt",
+  "moved_mm": 2.9,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 100,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "First latch, 10 deg face, 5 N",
+  "load": "Design payload 1.0 kg",
+  "tilt": 100,
+  "case": "pull",
+  "moved_mm": 70.3,
+  "out": true
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 20,
+  "case": "still",
+  "moved_mm": 1.7,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 20,
+  "case": "jolt",
+  "moved_mm": 1.8,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 20,
+  "case": "carry",
+  "moved_mm": 2.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 20,
+  "case": "pull",
+  "moved_mm": 1.7,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 45,
+  "case": "still",
+  "moved_mm": 1.6,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 45,
+  "case": "jolt",
+  "moved_mm": 1.6,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 45,
+  "case": "carry",
+  "moved_mm": 1.7,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 45,
+  "case": "pull",
+  "moved_mm": 1.5,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 60,
+  "case": "still",
+  "moved_mm": 1.5,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 60,
+  "case": "jolt",
+  "moved_mm": 1.6,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 60,
+  "case": "carry",
+  "moved_mm": 1.6,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 60,
+  "case": "pull",
+  "moved_mm": 1.5,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 70,
+  "case": "still",
+  "moved_mm": 1.5,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 70,
+  "case": "jolt",
+  "moved_mm": 1.6,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 70,
+  "case": "carry",
+  "moved_mm": 1.6,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 70,
+  "case": "pull",
+  "moved_mm": 1.4,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 75,
+  "case": "still",
+  "moved_mm": 1.5,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 75,
+  "case": "jolt",
+  "moved_mm": 1.5,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 75,
+  "case": "carry",
+  "moved_mm": 1.6,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 75,
+  "case": "pull",
+  "moved_mm": 1.4,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 80,
+  "case": "still",
+  "moved_mm": 1.5,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 80,
+  "case": "jolt",
+  "moved_mm": 1.5,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 80,
+  "case": "carry",
+  "moved_mm": 1.6,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 80,
+  "case": "pull",
+  "moved_mm": 1.4,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 90,
+  "case": "still",
+  "moved_mm": 1.4,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 90,
+  "case": "jolt",
+  "moved_mm": 1.5,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 90,
+  "case": "carry",
+  "moved_mm": 1.5,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 90,
+  "case": "pull",
+  "moved_mm": 1.4,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 100,
+  "case": "still",
+  "moved_mm": 1.4,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 100,
+  "case": "jolt",
+  "moved_mm": 1.5,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 100,
+  "case": "carry",
+  "moved_mm": 1.5,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 portrait",
+  "tilt": 100,
+  "case": "pull",
+  "moved_mm": 1.4,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 20,
+  "case": "still",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 20,
+  "case": "jolt",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 20,
+  "case": "carry",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 20,
+  "case": "pull",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 45,
+  "case": "still",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 45,
+  "case": "jolt",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 45,
+  "case": "carry",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 45,
+  "case": "pull",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 60,
+  "case": "still",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 60,
+  "case": "jolt",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 60,
+  "case": "carry",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 60,
+  "case": "pull",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 70,
+  "case": "still",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 70,
+  "case": "jolt",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 70,
+  "case": "carry",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 70,
+  "case": "pull",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 75,
+  "case": "still",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 75,
+  "case": "jolt",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 75,
+  "case": "carry",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 75,
+  "case": "pull",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 80,
+  "case": "still",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 80,
+  "case": "jolt",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 80,
+  "case": "carry",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 80,
+  "case": "pull",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 90,
+  "case": "still",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 90,
+  "case": "jolt",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 90,
+  "case": "carry",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 90,
+  "case": "pull",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 100,
+  "case": "still",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 100,
+  "case": "jolt",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 100,
+  "case": "carry",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPad Air 13 landscape",
+  "tilt": 100,
+  "case": "pull",
+  "moved_mm": 0.2,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 20,
+  "case": "still",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 20,
+  "case": "jolt",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 20,
+  "case": "carry",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 20,
+  "case": "pull",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 45,
+  "case": "still",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 45,
+  "case": "jolt",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 45,
+  "case": "carry",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 45,
+  "case": "pull",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 60,
+  "case": "still",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 60,
+  "case": "jolt",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 60,
+  "case": "carry",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 60,
+  "case": "pull",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 70,
+  "case": "still",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 70,
+  "case": "jolt",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 70,
+  "case": "carry",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 70,
+  "case": "pull",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 75,
+  "case": "still",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 75,
+  "case": "jolt",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 75,
+  "case": "carry",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 75,
+  "case": "pull",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 80,
+  "case": "still",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 80,
+  "case": "jolt",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 80,
+  "case": "carry",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 80,
+  "case": "pull",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 90,
+  "case": "still",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 90,
+  "case": "jolt",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 90,
+  "case": "carry",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 90,
+  "case": "pull",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 100,
+  "case": "still",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 100,
+  "case": "jolt",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 100,
+  "case": "carry",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "iPhone 13 mini landscape",
+  "tilt": 100,
+  "case": "pull",
+  "moved_mm": 0.3,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 20,
+  "case": "still",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 20,
+  "case": "jolt",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 20,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 20,
+  "case": "pull",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 45,
+  "case": "still",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 45,
+  "case": "jolt",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 45,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 45,
+  "case": "pull",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 60,
+  "case": "still",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 60,
+  "case": "jolt",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 60,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 60,
+  "case": "pull",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 70,
+  "case": "still",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 70,
+  "case": "jolt",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 70,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 70,
+  "case": "pull",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 75,
+  "case": "still",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 75,
+  "case": "jolt",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 75,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 75,
+  "case": "pull",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 80,
+  "case": "still",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 80,
+  "case": "jolt",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 80,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 80,
+  "case": "pull",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 90,
+  "case": "still",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 90,
+  "case": "jolt",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 90,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 90,
+  "case": "pull",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 100,
+  "case": "still",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 100,
+  "case": "jolt",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 100,
+  "case": "carry",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Tab S11 Ultra landscape",
+  "tilt": 100,
+  "case": "pull",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 20,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 20,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 20,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 20,
+  "case": "pull",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 45,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 45,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 45,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 45,
+  "case": "pull",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 60,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 60,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 60,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 60,
+  "case": "pull",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 70,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 70,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 70,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 70,
+  "case": "pull",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 75,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 75,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 75,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 75,
+  "case": "pull",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 80,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 80,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 80,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 80,
+  "case": "pull",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 90,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 90,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 90,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 90,
+  "case": "pull",
+  "moved_mm": 0.1,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 100,
+  "case": "still",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 100,
+  "case": "jolt",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 100,
+  "case": "carry",
+  "moved_mm": 0.0,
+  "out": false
+ },
+ {
+  "grip": "Chosen jaw",
+  "load": "Design payload 1.0 kg",
+  "tilt": 100,
+  "case": "pull",
+  "moved_mm": 0.1,
+  "out": false
+ }
+]

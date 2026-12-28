@@ -1,0 +1,954 @@
+{
+ "table": {
+  "iPad Air 13 portrait": {
+   "20": {
+    "reachable": 615,
+    "steady": 462,
+    "best_tip_N": 12.2,
+    "slope_deg": 29.6,
+    "heights": [
+     193,
+     385
+    ],
+    "centre": [
+     -36,
+     241
+    ],
+    "q1": 120.3,
+    "q2": -3.3
+   },
+   "30": {
+    "reachable": 625,
+    "steady": 473,
+    "best_tip_N": 12.2,
+    "slope_deg": 33.4,
+    "heights": [
+     190,
+     374
+    ],
+    "centre": [
+     -19,
+     222
+    ],
+    "q1": 114.5,
+    "q2": -17.2
+   },
+   "40": {
+    "reachable": 624,
+    "steady": 481,
+    "best_tip_N": 12.2,
+    "slope_deg": 37.6,
+    "heights": [
+     161,
+     361
+    ],
+    "centre": [
+     -10,
+     193
+    ],
+    "q1": 106.3,
+    "q2": -36.9
+   },
+   "50": {
+    "reachable": 606,
+    "steady": 484,
+    "best_tip_N": 12.3,
+    "slope_deg": 40.7,
+    "heights": [
+     146,
+     346
+    ],
+    "centre": [
+     8,
+     186
+    ],
+    "q1": 99.1,
+    "q2": -43.9
+   },
+   "60": {
+    "reachable": 534,
+    "steady": 439,
+    "best_tip_N": 12.2,
+    "slope_deg": 42.8,
+    "heights": [
+     153,
+     329
+    ],
+    "centre": [
+     35,
+     193
+    ],
+    "q1": 95.3,
+    "q2": -39.9
+   },
+   "70": {
+    "reachable": 413,
+    "steady": 350,
+    "best_tip_N": 12.0,
+    "slope_deg": 42.9,
+    "heights": [
+     159,
+     303
+    ],
+    "centre": [
+     68,
+     207
+    ],
+    "q1": 90.3,
+    "q2": -31.5
+   },
+   "80": {
+    "reachable": 290,
+    "steady": 255,
+    "best_tip_N": 12.3,
+    "slope_deg": 41.1,
+    "heights": [
+     163,
+     275
+    ],
+    "centre": [
+     94,
+     195
+    ],
+    "q1": 82.5,
+    "q2": -35.1
+   },
+   "90": {
+    "reachable": 184,
+    "steady": 172,
+    "best_tip_N": 12.1,
+    "slope_deg": 36.9,
+    "heights": [
+     165,
+     253
+    ],
+    "centre": [
+     126,
+     197
+    ],
+    "q1": 75.9,
+    "q2": -29.2
+   },
+   "100": {
+    "reachable": 92,
+    "steady": 91,
+    "best_tip_N": 12.1,
+    "slope_deg": 33.1,
+    "heights": [
+     158,
+     222
+    ],
+    "centre": [
+     157,
+     190
+    ],
+    "q1": 67.7,
+    "q2": -25.9
+   }
+  },
+  "iPad Air 13 landscape": {
+   "20": {
+    "reachable": 623,
+    "steady": 528,
+    "best_tip_N": 16.6,
+    "slope_deg": 31.8,
+    "heights": [
+     182,
+     374
+    ],
+    "centre": [
+     -29,
+     190
+    ],
+    "q1": 129.6,
+    "q2": -15.0
+   },
+   "30": {
+    "reachable": 630,
+    "steady": 540,
+    "best_tip_N": 12.4,
+    "slope_deg": 29.8,
+    "heights": [
+     173,
+     357
+    ],
+    "centre": [
+     -23,
+     221
+    ],
+    "q1": 131.8,
+    "q2": 1.0
+   },
+   "40": {
+    "reachable": 628,
+    "steady": 541,
+    "best_tip_N": 12.4,
+    "slope_deg": 34.1,
+    "heights": [
+     148,
+     340
+    ],
+    "centre": [
+     -16,
+     180
+    ],
+    "q1": 127.9,
+    "q2": -19.9
+   },
+   "50": {
+    "reachable": 607,
+    "steady": 542,
+    "best_tip_N": 12.0,
+    "slope_deg": 36.2,
+    "heights": [
+     121,
+     321
+    ],
+    "centre": [
+     -2,
+     177
+    ],
+    "q1": 122.7,
+    "q2": -23.7
+   },
+   "60": {
+    "reachable": 535,
+    "steady": 494,
+    "best_tip_N": 12.3,
+    "slope_deg": 39.2,
+    "heights": [
+     125,
+     301
+    ],
+    "centre": [
+     11,
+     165
+    ],
+    "q1": 115.1,
+    "q2": -32.5
+   },
+   "70": {
+    "reachable": 413,
+    "steady": 393,
+    "best_tip_N": 12.2,
+    "slope_deg": 41.4,
+    "heights": [
+     128,
+     272
+    ],
+    "centre": [
+     32,
+     168
+    ],
+    "q1": 109.0,
+    "q2": -31.4
+   },
+   "80": {
+    "reachable": 290,
+    "steady": 283,
+    "best_tip_N": 12.4,
+    "slope_deg": 44.5,
+    "heights": [
+     131,
+     243
+    ],
+    "centre": [
+     59,
+     171
+    ],
+    "q1": 100.1,
+    "q2": -30.4
+   },
+   "90": {
+    "reachable": 184,
+    "steady": 184,
+    "best_tip_N": 12.4,
+    "slope_deg": 45.6,
+    "heights": [
+     132,
+     220
+    ],
+    "centre": [
+     78,
+     164
+    ],
+    "q1": 93.4,
+    "q2": -31.4
+   },
+   "100": {
+    "reachable": 92,
+    "steady": 92,
+    "best_tip_N": 12.2,
+    "slope_deg": 42.0,
+    "heights": [
+     126,
+     190
+    ],
+    "centre": [
+     104,
+     166
+    ],
+    "q1": 86.0,
+    "q2": -27.3
+   }
+  },
+  "iPhone 18 Pro Max portrait": {
+   "20": {
+    "reachable": 623,
+    "steady": 603,
+    "best_tip_N": 17.9,
+    "slope_deg": 29.5,
+    "heights": [
+     165,
+     365
+    ],
+    "centre": [
+     -5,
+     293
+    ],
+    "q1": 122.7,
+    "q2": 31.4
+   },
+   "30": {
+    "reachable": 630,
+    "steady": 609,
+    "best_tip_N": 13.2,
+    "slope_deg": 30.6,
+    "heights": [
+     137,
+     345
+    ],
+    "centre": [
+     0,
+     273
+    ],
+    "q1": 125.6,
+    "q2": 25.5
+   },
+   "40": {
+    "reachable": 628,
+    "steady": 609,
+    "best_tip_N": 16.0,
+    "slope_deg": 38.2,
+    "heights": [
+     99,
+     323
+    ],
+    "centre": [
+     3,
+     163
+    ],
+    "q1": 127.9,
+    "q2": -19.9
+   },
+   "50": {
+    "reachable": 607,
+    "steady": 590,
+    "best_tip_N": 13.4,
+    "slope_deg": 38.6,
+    "heights": [
+     101,
+     301
+    ],
+    "centre": [
+     6,
+     157
+    ],
+    "q1": 127.9,
+    "q2": -19.9
+   },
+   "60": {
+    "reachable": 535,
+    "steady": 519,
+    "best_tip_N": 12.5,
+    "slope_deg": 40.2,
+    "heights": [
+     102,
+     278
+    ],
+    "centre": [
+     16,
+     150
+    ],
+    "q1": 122.7,
+    "q2": -23.7
+   },
+   "70": {
+    "reachable": 413,
+    "steady": 406,
+    "best_tip_N": 12.0,
+    "slope_deg": 41.9,
+    "heights": [
+     104,
+     248
+    ],
+    "centre": [
+     32,
+     152
+    ],
+    "q1": 115.5,
+    "q2": -24.3
+   },
+   "80": {
+    "reachable": 290,
+    "steady": 287,
+    "best_tip_N": 12.5,
+    "slope_deg": 45.2,
+    "heights": [
+     105,
+     217
+    ],
+    "centre": [
+     56,
+     145
+    ],
+    "q1": 103.6,
+    "q2": -29.4
+   },
+   "90": {
+    "reachable": 184,
+    "steady": 184,
+    "best_tip_N": 12.2,
+    "slope_deg": 47.4,
+    "heights": [
+     107,
+     195
+    ],
+    "centre": [
+     70,
+     139
+    ],
+    "q1": 96.7,
+    "q2": -31.0
+   },
+   "100": {
+    "reachable": 85,
+    "steady": 85,
+    "best_tip_N": 12.2,
+    "slope_deg": 48.7,
+    "heights": [
+     109,
+     165
+    ],
+    "centre": [
+     107,
+     141
+    ],
+    "q1": 83.1,
+    "q2": -26.9
+   }
+  },
+  "iPhone 13 mini landscape": {
+   "20": {
+    "reachable": 623,
+    "steady": 623,
+    "best_tip_N": 370.3,
+    "slope_deg": 32.2,
+    "heights": [
+     148,
+     348
+    ],
+    "centre": [
+     41,
+     268
+    ],
+    "q1": 124.2,
+    "q2": 28.4
+   },
+   "30": {
+    "reachable": 630,
+    "steady": 630,
+    "best_tip_N": 38.1,
+    "slope_deg": 32.6,
+    "heights": [
+     112,
+     320
+    ],
+    "centre": [
+     42,
+     256
+    ],
+    "q1": 124.2,
+    "q2": 28.4
+   },
+   "40": {
+    "reachable": 628,
+    "steady": 628,
+    "best_tip_N": 15.9,
+    "slope_deg": 30.9,
+    "heights": [
+     67,
+     291
+    ],
+    "centre": [
+     33,
+     275
+    ],
+    "q1": 119.6,
+    "q2": 42.3
+   },
+   "50": {
+    "reachable": 607,
+    "steady": 607,
+    "best_tip_N": 15.2,
+    "slope_deg": 33.5,
+    "heights": [
+     63,
+     263
+    ],
+    "centre": [
+     38,
+     223
+    ],
+    "q1": 125.6,
+    "q2": 25.5
+   },
+   "60": {
+    "reachable": 535,
+    "steady": 535,
+    "best_tip_N": 18.3,
+    "slope_deg": 37.9,
+    "heights": [
+     60,
+     236
+    ],
+    "centre": [
+     41,
+     156
+    ],
+    "q1": 127.8,
+    "q2": 1.5
+   },
+   "70": {
+    "reachable": 413,
+    "steady": 413,
+    "best_tip_N": 14.8,
+    "slope_deg": 38.0,
+    "heights": [
+     57,
+     201
+    ],
+    "centre": [
+     33,
+     145
+    ],
+    "q1": 127.8,
+    "q2": 1.5
+   },
+   "80": {
+    "reachable": 290,
+    "steady": 290,
+    "best_tip_N": 15.2,
+    "slope_deg": 39.9,
+    "heights": [
+     56,
+     168
+    ],
+    "centre": [
+     24,
+     112
+    ],
+    "q1": 126.9,
+    "q2": -9.7
+   },
+   "90": {
+    "reachable": 184,
+    "steady": 184,
+    "best_tip_N": 13.6,
+    "slope_deg": 39.9,
+    "heights": [
+     57,
+     145
+    ],
+    "centre": [
+     14,
+     105
+    ],
+    "q1": 126.9,
+    "q2": -9.7
+   },
+   "100": {
+    "reachable": 85,
+    "steady": 85,
+    "best_tip_N": 13.6,
+    "slope_deg": 41.7,
+    "heights": [
+     60,
+     116
+    ],
+    "centre": [
+     19,
+     100
+    ],
+    "q1": 118.5,
+    "q2": -15.1
+   }
+  },
+  "Tab S11 Ultra landscape": {
+   "20": {
+    "reachable": 623,
+    "steady": 515,
+    "best_tip_N": 12.4,
+    "slope_deg": 22.8,
+    "heights": [
+     181,
+     373
+    ],
+    "centre": [
+     -34,
+     309
+    ],
+    "q1": 123.5,
+    "q2": 36.3
+   },
+   "30": {
+    "reachable": 630,
+    "steady": 528,
+    "best_tip_N": 13.7,
+    "slope_deg": 31.7,
+    "heights": [
+     180,
+     356
+    ],
+    "centre": [
+     -28,
+     180
+    ],
+    "q1": 133.5,
+    "q2": -15.5
+   },
+   "40": {
+    "reachable": 628,
+    "steady": 532,
+    "best_tip_N": 12.4,
+    "slope_deg": 32.3,
+    "heights": [
+     146,
+     338
+    ],
+    "centre": [
+     -14,
+     194
+    ],
+    "q1": 130.7,
+    "q2": -10.5
+   },
+   "50": {
+    "reachable": 607,
+    "steady": 528,
+    "best_tip_N": 12.4,
+    "slope_deg": 35.2,
+    "heights": [
+     118,
+     318
+    ],
+    "centre": [
+     0,
+     182
+    ],
+    "q1": 124.6,
+    "q2": -18.6
+   },
+   "60": {
+    "reachable": 535,
+    "steady": 487,
+    "best_tip_N": 12.1,
+    "slope_deg": 37.8,
+    "heights": [
+     122,
+     298
+    ],
+    "centre": [
+     5,
+     162
+    ],
+    "q1": 120.1,
+    "q2": -29.4
+   },
+   "70": {
+    "reachable": 413,
+    "steady": 392,
+    "best_tip_N": 12.2,
+    "slope_deg": 40.2,
+    "heights": [
+     125,
+     269
+    ],
+    "centre": [
+     25,
+     165
+    ],
+    "q1": 113.3,
+    "q2": -29.4
+   },
+   "80": {
+    "reachable": 290,
+    "steady": 285,
+    "best_tip_N": 12.0,
+    "slope_deg": 42.3,
+    "heights": [
+     127,
+     239
+    ],
+    "centre": [
+     44,
+     167
+    ],
+    "q1": 107.3,
+    "q2": -28.1
+   },
+   "90": {
+    "reachable": 184,
+    "steady": 184,
+    "best_tip_N": 12.2,
+    "slope_deg": 45.1,
+    "heights": [
+     129,
+     217
+    ],
+    "centre": [
+     62,
+     161
+    ],
+    "q1": 100.1,
+    "q2": -30.4
+   },
+   "100": {
+    "reachable": 92,
+    "steady": 92,
+    "best_tip_N": 12.2,
+    "slope_deg": 43.4,
+    "heights": [
+     123,
+     187
+    ],
+    "centre": [
+     87,
+     163
+    ],
+    "q1": 92.1,
+    "q2": -27.4
+   }
+  },
+  "Design payload 1.0 kg": {
+   "20": {
+    "reachable": 615,
+    "steady": 408,
+    "best_tip_N": 12.2,
+    "slope_deg": 25.6,
+    "heights": [
+     193,
+     385
+    ],
+    "centre": [
+     -44,
+     233
+    ],
+    "q1": 123.9,
+    "q2": -4.7
+   },
+   "30": {
+    "reachable": 625,
+    "steady": 427,
+    "best_tip_N": 12.1,
+    "slope_deg": 30.1,
+    "heights": [
+     198,
+     374
+    ],
+    "centre": [
+     -35,
+     198
+    ],
+    "q1": 117.8,
+    "q2": -26.8
+   },
+   "40": {
+    "reachable": 624,
+    "steady": 425,
+    "best_tip_N": 12.1,
+    "slope_deg": 32.7,
+    "heights": [
+     185,
+     361
+    ],
+    "centre": [
+     -18,
+     201
+    ],
+    "q1": 113.3,
+    "q2": -29.4
+   },
+   "50": {
+    "reachable": 606,
+    "steady": 419,
+    "best_tip_N": 12.1,
+    "slope_deg": 35.8,
+    "heights": [
+     162,
+     346
+    ],
+    "centre": [
+     -8,
+     186
+    ],
+    "q1": 107.1,
+    "q2": -41.1
+   },
+   "60": {
+    "reachable": 534,
+    "steady": 384,
+    "best_tip_N": 12.1,
+    "slope_deg": 37.7,
+    "heights": [
+     153,
+     329
+    ],
+    "centre": [
+     19,
+     201
+    ],
+    "q1": 105.1,
+    "q2": -33.0
+   },
+   "70": {
+    "reachable": 413,
+    "steady": 308,
+    "best_tip_N": 12.0,
+    "slope_deg": 40.1,
+    "heights": [
+     159,
+     303
+    ],
+    "centre": [
+     36,
+     199
+    ],
+    "q1": 101.4,
+    "q2": -34.2
+   },
+   "80": {
+    "reachable": 290,
+    "steady": 227,
+    "best_tip_N": 12.1,
+    "slope_deg": 39.4,
+    "heights": [
+     163,
+     275
+    ],
+    "centre": [
+     62,
+     203
+    ],
+    "q1": 96.7,
+    "q2": -31.0
+   },
+   "90": {
+    "reachable": 184,
+    "steady": 153,
+    "best_tip_N": 12.1,
+    "slope_deg": 35.9,
+    "heights": [
+     165,
+     253
+    ],
+    "centre": [
+     86,
+     205
+    ],
+    "q1": 92.1,
+    "q2": -27.4
+   },
+   "100": {
+    "reachable": 85,
+    "steady": 70,
+    "best_tip_N": 12.3,
+    "slope_deg": 33.1,
+    "heights": [
+     166,
+     222
+    ],
+    "centre": [
+     109,
+     198
+    ],
+    "q1": 86.0,
+    "q2": -27.3
+   }
+  }
+ },
+ "drives": [
+  {
+   "joint": "Shoulder",
+   "worst_hold_Nm": 3.8632573638331205,
+   "worst_gravity_Nm": 3.834216034032107,
+   "ratio": 40,
+   "centre_mm": 28.0,
+   "lead_deg": 3.576334374997351,
+   "friction_needed_to_lock": 0.05873078879911928,
+   "efficiency": 0.36754157300226925,
+   "clutch_Nm": 5.0,
+   "clutch_min_margin": 1.1001079140591228,
+   "gear_allow_Nm": 5.79,
+   "gear_margin": 1.0069565217391305,
+   "clutch_spring_N": 510.20408163265313,
+   "motor_Nm": 0.260801519860206,
+   "motor_share_of_stall": 0.3365180901422013,
+   "joint_deg_s": 9.05652806955895
+  },
+  {
+   "joint": "Elbow",
+   "worst_hold_Nm": 2.9780763996941406,
+   "worst_gravity_Nm": 2.3892969738650707,
+   "ratio": 40,
+   "centre_mm": 28.0,
+   "lead_deg": 3.576334374997351,
+   "friction_needed_to_lock": 0.05873078879911928,
+   "efficiency": 0.36754157300226925,
+   "clutch_Nm": 4.5,
+   "clutch_min_margin": 1.2843861226638917,
+   "gear_allow_Nm": 5.79,
+   "gear_margin": 1.118840579710145,
+   "clutch_spring_N": 459.1836734693878,
+   "motor_Nm": 0.16251882435693327,
+   "motor_share_of_stall": 0.20970170884765582,
+   "joint_deg_s": 10.787571674229497
+  },
+  {
+   "joint": "Wrist",
+   "worst_hold_Nm": 1.1523417504344946,
+   "worst_gravity_Nm": 0.5460473358069136,
+   "ratio": 40,
+   "centre_mm": 23.0,
+   "lead_deg": 3.2704879231835657,
+   "friction_needed_to_lock": 0.0536967211877662,
+   "efficiency": 0.3472435206364663,
+   "clutch_Nm": 1.8,
+   "clutch_min_margin": 1.327731117459823,
+   "gear_allow_Nm": 2.67,
+   "gear_margin": 1.289855072463768,
+   "clutch_spring_N": 233.7662337662338,
+   "motor_Nm": 0.03931299674116724,
+   "motor_share_of_stall": 0.10028825699277358,
+   "joint_deg_s": 31.040055133749313
+  }
+ ],
+ "side": {
+  "applied": 0.4141695226113892,
+  "available": 2.951829
+ },
+ "energy": {
+  "pack_Wh": 24.12,
+  "day_Wh": 1.8711111111111112,
+  "days": 10.312589073634205,
+  "watch_hours": 77.18400000000001
+ },
+ "jaw": {
+  "needed_leaning_N": 2.3232443114562935,
+  "needed_hand_N": 10.0,
+  "spring_N": 13.0,
+  "holds_N_friction_0.2": 11.42477260754433,
+  "holds_N_friction_0.4": 16.520889499344598
+ },
+ "stand_mass": 3.32
+}
